@@ -18,14 +18,14 @@ Actualmente me encuentro en búsqueda de mi primera oportunidad en el área de d
 
 ## 🧰 Tecnologías
 
-- Java  
-- MySQL  
-- SQL  
-- MVC  
-- API REST  
-- HTML, CSS, JavaScript  
-- Git & GitHub  
-- Postman  
+- Java
+- MySQL
+- SQL
+- MVC
+- API REST
+- HTML, CSS, JavaScript
+- Git & GitHub
+- Postman
 
 ---
 
